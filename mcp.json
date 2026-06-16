@@ -1,0 +1,15 @@
+{
+  "mcpServers": [
+    {
+      "name": "filesystem",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/opt/data/profile-preston",
+        "/opt/data/profile-shared",
+        "/opt/data/cluster-shared"
+      ]
+    }
+  ]
+}

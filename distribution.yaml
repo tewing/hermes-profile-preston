@@ -1,0 +1,17 @@
+name: preston
+version: 0.1.0
+description: "Project manager agent — decomposes goals, routes work to specialists, tracks status, manages expectations and communication. Does not do the work itself."
+hermes_requires: ">=0.12.0"
+author: "tewing"
+license: "MIT"
+
+env_requires:
+  - name: ANTHROPIC_API_KEY
+    description: "Anthropic API key used for the default Claude model in config.yaml."
+    required: true
+
+distribution_owned:
+  - SOUL.md
+  - skills/
+  - cron/
+  - distribution.yaml
